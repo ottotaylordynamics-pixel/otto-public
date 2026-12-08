@@ -1,0 +1,2 @@
+# Privacy overview
+Otto is designed to run chat inference on-device and store conversations in local app storage. Optional model downloads and external links require internet access. This overview is not a comprehensive privacy policy or independent security audit. Avoid entering sensitive information into an early preview. Purchases are handled by the external storefront. Contact otto.taylordynamics@gmail.com with privacy questions.
