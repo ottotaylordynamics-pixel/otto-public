@@ -1,0 +1,2 @@
+# Installation
+Otto v0.5 targets Android 9+ on ARM64. Compatibility varies. Obtain the package and current installation instructions from the [official storefront](https://payhip.com/b/yB8jA). Follow Android installation prompts only for the trusted package; do not disable security protections globally. Model downloads require internet access. For installation problems contact support with your device model, Android version and error message, excluding personal data.
